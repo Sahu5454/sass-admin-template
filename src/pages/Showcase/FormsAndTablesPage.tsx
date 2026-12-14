@@ -12,7 +12,7 @@ export const FormsPage: React.FC<{ section: FormSection }> = ({ section }) => {
   const [firstName, setFirstName] = useState('');
   const [email, setEmail] = useState('');
   const [errors, setErrors] = useState<{ firstName?: string; email?: string }>({});
-  const [editorText, setEditorText] = useState('Welcome to the Skote Rich Text Workspace.');
+  const [editorText, setEditorText] = useState("Welcome to Himanshu's Rich Text Workspace.");
   const [uploadedNames, setUploadedNames] = useState<string[]>([]);
 
   const labelMap: Record<FormSection, string> = {
@@ -128,7 +128,7 @@ export const FormsPage: React.FC<{ section: FormSection }> = ({ section }) => {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
               <label className="block font-medium">Text Input</label>
-              <input defaultValue="Skote Enterprise" className="mt-1 w-full rounded-md border border-[#ced4da] px-3 py-2 dark:border-[#32394e] dark:bg-[#222736]" />
+              <input defaultValue="Rudra Innovative" className="mt-1 w-full rounded-md border border-[#ced4da] px-3 py-2 dark:border-[#32394e] dark:bg-[#222736]" />
             </div>
             <div>
               <label className="block font-medium">Select Option</label>

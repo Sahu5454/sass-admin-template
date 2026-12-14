@@ -17,8 +17,8 @@ export const UserProfilePage: React.FC = () => {
         <div className="space-y-5 xl:col-span-4">
           <div className="skote-card overflow-hidden">
             <div className="bg-[#556ee6]/15 px-5 pb-10 pt-5">
-              <h2 className="text-[15px] font-semibold text-[#556ee6]">Welcome Back !</h2>
-              <p className="text-[12.5px] text-[#556ee6]/85">Skote Member Profile</p>
+              <h2 className="text-[15px] font-semibold text-[#556ee6]">Welcome Back, {userProfile.name}!</h2>
+              <p className="text-[12.5px] text-[#556ee6]/85">Rudra Innovative · Member Profile</p>
             </div>
             <div className="px-5 pb-5">
               <div className="-mt-8 mb-3 inline-block rounded-full border-4 border-white bg-white dark:border-[#2a3042] dark:bg-[#2a3042]">

@@ -85,8 +85,8 @@ export const InvoiceDetailsPage: React.FC = () => {
       <div className="skote-card mx-auto max-w-4xl p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#eff2f7] pb-6 dark:border-[#32394e]">
           <div>
-            <h2 className="text-[20px] font-bold tracking-wider text-[#556ee6]">SKOTE</h2>
-            <p className="mt-1 text-[12.5px] text-[#74788d]">412 Mercer St, Suite 400, Seattle, WA</p>
+            <h2 className="text-[20px] font-bold tracking-wider text-[#556ee6]">RUDRA INNOVATIVE</h2>
+            <p className="mt-1 text-[12.5px] text-[#74788d]">Prepared by Himanshu · himanshu@rudrainnovative.in</p>
           </div>
           <div className="text-end">
             <h3 className="text-[16px] font-bold text-[#495057] tabular-nums dark:text-[#eff2f7]">

@@ -540,7 +540,7 @@ export const CartPage: React.FC = () => {
         <div className="skote-card p-5 xl:col-span-4">
           <h3 className="mb-4 text-[15px] font-semibold text-[#495057] dark:text-[#eff2f7]">Order Summary</h3>
           <div className="mb-4">
-            <label htmlFor="coupon-input" className="text-[12px] text-[#74788d]">Promo Code (try SAVE10 or SKOTE15)</label>
+            <label htmlFor="coupon-input" className="text-[12px] text-[#74788d]">Promo Code (try SAVE10 or VELORA15)</label>
             <input
               id="coupon-input"
               value={coupon}
@@ -585,11 +585,11 @@ export const CartPage: React.FC = () => {
 
 /* 6. CHECKOUT */
 export const CheckoutPage: React.FC = () => {
-  const { cart, clearCart, addToast } = useTheme();
+  const { cart, clearCart, addToast, userProfile } = useTheme();
   const navigate = useNavigate();
   const [step, setStep] = useState<1 | 2>(1);
-  const [name, setName] = useState('Henry Wells');
-  const [address, setAddress] = useState('412 Mercer St, Seattle, WA 98109');
+  const [name, setName] = useState(userProfile.name);
+  const [address, setAddress] = useState('Rudra Innovative Office, Sector 62, Noida');
   const [paymentMethod, setPaymentMethod] = useState('Card');
 
   const totals = calculateCartTotals(cart);
@@ -714,7 +714,7 @@ export const ShopsPage: React.FC = () => {
     { name: 'Brendle Audio Studio', owner: 'Marcus Vance', products: 112, revenue: '$48,250' },
     { name: 'TechCraft Wearables', owner: 'Sarah Jenkins', products: 86, revenue: '$34,900' },
     { name: 'Nordic Desk & Home', owner: 'Elena Rostova', products: 64, revenue: '$28,120' },
-    { name: 'Apex Peripherals', owner: 'Henry Wells', products: 148, revenue: '$62,400' },
+    { name: 'Rudra Electronics Hub', owner: 'Himanshu', products: 148, revenue: '$62,400' },
   ];
 
   return (

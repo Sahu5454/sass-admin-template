@@ -4,8 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Breadcrumb } from '../../components/Common/Breadcrumb';
 import { Avatar } from '../../components/Common/Avatar';
 import { useTheme } from '../../context/ThemeContext';
-import { ASSETS } from '../../data/dashboardData';
-import { SkoteLogoMark } from '../../components/Sidebar/Sidebar';
+import { BrandLogoMark } from '../../components/Sidebar/Sidebar';
 
 const AuthShell: React.FC<{ title: string; subtitle: string; children: React.ReactNode }> = ({
   title,
@@ -20,13 +19,13 @@ const AuthShell: React.FC<{ title: string; subtitle: string; children: React.Rea
             <h1 className="text-[17px] font-bold text-[#556ee6]">{title}</h1>
             <p className="mt-1 text-[13px] text-[#556ee6]/80">{subtitle}</p>
           </div>
-          <SkoteLogoMark className="h-10 w-10" />
+          <BrandLogoMark className="h-10 w-10" />
         </div>
         <div className="p-6">{children}</div>
       </div>
       <div className="mt-5 text-center text-[12.5px] text-[#74788d]">
         <Link to="/" className="font-medium text-[#556ee6] hover:underline">
-          ← Back to Skote Dashboard
+          ← Back to Velora Dashboard
         </Link>
       </div>
     </div>
@@ -36,17 +35,17 @@ const AuthShell: React.FC<{ title: string; subtitle: string; children: React.Rea
 export const LoginPage: React.FC = () => {
   const navigate = useNavigate();
   const { addToast } = useTheme();
-  const [email, setEmail] = useState('henry.wells@skote.io');
+  const [email, setEmail] = useState('himanshu@rudrainnovative.in');
   const [password, setPassword] = useState('••••••••');
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    addToast('Signed In', 'Welcome back to Skote Admin Dashboard.', 'success');
+    addToast('Signed In', 'Welcome back, Himanshu!', 'success');
     navigate('/');
   };
 
   return (
-    <AuthShell title="Welcome Back !" subtitle="Sign in to continue to Skote.">
+    <AuthShell title="Welcome Back !" subtitle="Sign in to Rudra Innovative workspace.">
       <form onSubmit={handleSubmit} className="space-y-4 text-[13px]">
         <div>
           <label className="block font-medium">Email / Username</label>
@@ -96,7 +95,7 @@ export const RegisterPage: React.FC = () => {
   const [email, setEmail] = useState('');
 
   return (
-    <AuthShell title="Free Register" subtitle="Get your free Skote account now.">
+    <AuthShell title="Free Register" subtitle="Get your free Velora account now.">
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -148,7 +147,7 @@ export const RecoverPasswordPage: React.FC = () => {
   const [email, setEmail] = useState('');
 
   return (
-    <AuthShell title="Reset Password" subtitle="Reset password with Skote.">
+    <AuthShell title="Reset Password" subtitle="Reset password with Velora.">
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -180,6 +179,7 @@ export const RecoverPasswordPage: React.FC = () => {
 
 export const LockScreenPage: React.FC = () => {
   const navigate = useNavigate();
+  const { userProfile } = useTheme();
   return (
     <AuthShell title="Lock Screen" subtitle="Enter your password to unlock the screen!">
       <form
@@ -190,8 +190,8 @@ export const LockScreenPage: React.FC = () => {
         className="space-y-4 text-center text-[13px]"
       >
         <div className="flex flex-col items-center">
-          <Avatar src={ASSETS.henryAvatar} name="Henry Wells" size="lg" />
-          <p className="mt-2 font-semibold">Henry Wells</p>
+          <Avatar src={userProfile.avatar} name={userProfile.name} size="lg" />
+          <p className="mt-2 font-semibold">{userProfile.name}</p>
         </div>
         <div className="text-start">
           <label className="block font-medium">Password</label>
@@ -272,9 +272,9 @@ export const ComingSoonPage: React.FC = () => {
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center p-6 text-center">
-      <SkoteLogoMark className="h-12 w-12" />
-      <h1 className="mt-5 text-[26px] font-bold">Let's get started with Skote</h1>
-      <p className="mt-2 text-[13.5px] text-[#74788d]">New enterprise analytics release launching soon.</p>
+      <BrandLogoMark className="h-12 w-12" />
+      <h1 className="mt-5 text-[26px] font-bold">Rudra Innovative · Launching Soon</h1>
+      <p className="mt-2 text-[13.5px] text-[#74788d]">New release built by Himanshu — rolling out shortly.</p>
       <div className="mt-6 grid grid-cols-4 gap-3">
         {[
           { label: 'Days', val: days },

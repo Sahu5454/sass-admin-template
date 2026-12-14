@@ -54,16 +54,17 @@ const ICON_MAP: Record<string, React.FC<{ className?: string }>> = {
   Compass,
 };
 
-export const SkoteLogoMark: React.FC<{ className?: string }> = ({ className = 'h-7 w-7' }) => (
+export const BrandLogoMark: React.FC<{ className?: string }> = ({ className = 'h-7 w-7' }) => (
   <svg viewBox="0 0 36 36" fill="none" className={className} aria-hidden="true">
-    <rect x="2" y="2" width="32" height="32" rx="8" fill="#556ee6" />
+    <rect x="2" y="2" width="32" height="32" rx="9" fill="#556ee6" />
     <path
-      d="M18 8L27 13V23L18 28L9 23V13L18 8Z"
+      d="M10.5 11.5L18 25.5L25.5 11.5"
       stroke="white"
-      strokeWidth="2.2"
+      strokeWidth="2.8"
+      strokeLinecap="round"
       strokeLinejoin="round"
     />
-    <path d="M18 14L22.5 16.6V21.4L18 24L13.5 21.4V16.6L18 14Z" fill="white" />
+    <circle cx="18" cy="11.5" r="2.2" fill="#34c38f" />
   </svg>
 );
 
@@ -154,14 +155,14 @@ export const Sidebar: React.FC = () => {
         {/* Brand Logo Box */}
         <div className="flex h-[70px] shrink-0 items-center justify-between px-5">
           <Link to="/" className="flex items-center gap-2.5 whitespace-nowrap">
-            <SkoteLogoMark className="h-7 w-7 shrink-0" />
+            <BrandLogoMark className="h-7 w-7 shrink-0" />
             {!isCondensed && (
               <span
                 className={`text-[18px] font-bold tracking-wider ${
                   isDarkSurface ? 'text-white' : 'text-[#495057]'
                 }`}
               >
-                SKOTE
+                VELORA
               </span>
             )}
           </Link>

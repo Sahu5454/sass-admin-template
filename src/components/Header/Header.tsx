@@ -17,7 +17,7 @@ import { NAVIGATION_SECTIONS } from '../../data/navigationData';
 import type { LanguageCode } from '../../types/skote';
 import { NotificationDropdown } from './NotificationDropdown';
 import { UserDropdown } from './UserDropdown';
-import { SkoteLogoMark } from '../Sidebar/Sidebar';
+import { BrandLogoMark } from '../Sidebar/Sidebar';
 
 const LANGUAGES: { code: LanguageCode; label: string; flag: string }[] = [
   { code: 'en', label: 'English', flag: 'US' },
@@ -142,9 +142,9 @@ export const Header: React.FC = () => {
       <div className="flex items-center gap-3">
         {settings.layoutType === 'horizontal' && (
           <Link to="/" className="mr-3 flex items-center gap-2 whitespace-nowrap">
-            <SkoteLogoMark className="h-7 w-7" />
+            <BrandLogoMark className="h-7 w-7" />
             <span className={`text-[18px] font-bold tracking-wider ${isColored || isDarkBar ? 'text-white' : 'text-[#495057]'}`}>
-              SKOTE
+              VELORA
             </span>
           </Link>
         )}

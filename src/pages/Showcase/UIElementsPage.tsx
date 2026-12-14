@@ -43,7 +43,7 @@ export const UIElementsPage: React.FC<{ section: UIElementSection }> = ({ sectio
         <div className="skote-card space-y-3 p-5">
           <h3 className="text-[15px] font-semibold">Dismissible Alerts</h3>
           {[
-            { id: 'primary', text: 'A simple primary alert with Skote indigo accent.', cls: 'bg-[#556ee6]/15 text-[#556ee6] border-[#556ee6]/30' },
+            { id: 'primary', text: 'A simple primary alert with Velora indigo accent.', cls: 'bg-[#556ee6]/15 text-[#556ee6] border-[#556ee6]/30' },
             { id: 'success', text: 'Operation completed successfully with zero warnings.', cls: 'bg-[#34c38f]/15 text-[#229a6f] border-[#34c38f]/30' },
             { id: 'warning', text: 'Approaching monthly storage threshold (82% used).', cls: 'bg-[#f1b44c]/15 text-[#c88a1e] border-[#f1b44c]/30' },
             { id: 'danger', text: 'Payment authorization failed for invoice #INV-043.', cls: 'bg-[#f46a6a]/15 text-[#d94646] border-[#f46a6a]/30' },
@@ -205,7 +205,7 @@ export const UIElementsPage: React.FC<{ section: UIElementSection }> = ({ sectio
           >
             Launch Standard Modal
           </button>
-          <Modal open={modalOpen} onClose={() => setModalOpen(false)} title="Skote Modal Dialog">
+          <Modal open={modalOpen} onClose={() => setModalOpen(false)} title="Velora Modal Dialog">
             <p className="text-[13px] text-[#74788d]">
               This accessible modal supports Escape key dismissal, backdrop click, and full Dark mode contrast.
             </p>

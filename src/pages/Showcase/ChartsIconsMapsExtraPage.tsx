@@ -327,7 +327,7 @@ export const ExtraPage: React.FC<{
         <div className="skote-card mx-auto max-w-3xl divide-y divide-[#eff2f7] p-6 dark:divide-[#32394e]">
           {[
             { q: 'How do I switch between Vertical and Horizontal layouts?', a: 'Open the Layout Settings drawer from the gear icon in the top header and pick Vertical or Horizontal.' },
-            { q: 'Does Skote support RTL and Dark Mode?', a: 'Yes, both RTL direction and Dark Mode are synced globally via ThemeContext.' },
+            { q: 'Does Velora support RTL and Dark Mode?', a: 'Yes, both RTL direction and Dark Mode are synced globally via ThemeContext.' },
             { q: 'Can I export dashboard reports to CSV?', a: 'Click Export CSV on the Default Dashboard header to download filtered order reports.' },
           ].map((item, idx) => (
             <div key={item.q} className="py-3">
@@ -368,7 +368,7 @@ export const ExtraPage: React.FC<{
           {[
             { title: 'Studio Wireless Headphones', src: ASSETS.headphonesImg },
             { title: 'Minimalist Smart Watch Pro', src: ASSETS.smartwatchImg },
-            { title: 'Executive Portrait', src: ASSETS.henryAvatar },
+            { title: 'Himanshu — Workspace Lead', src: ASSETS.henryAvatar },
           ].map((g) => (
             <div key={g.title} className="skote-card overflow-hidden">
               <img src={g.src} alt={g.title} referrerPolicy="no-referrer" className="h-56 w-full object-cover" />

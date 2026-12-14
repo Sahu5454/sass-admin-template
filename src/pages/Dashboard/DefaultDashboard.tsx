@@ -47,7 +47,7 @@ export const DefaultDashboard: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', `skote-dashboard-${dateRange}.csv`);
+    link.setAttribute('download', `velora-dashboard-${dateRange}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

@@ -83,7 +83,7 @@ export const ACTIVITY_LINE_DATA = {
 export const RECENT_ACTIVITIES: ActivityItem[] = [
   {
     id: 'act-1',
-    title: 'Responded to need "Volunteer Activities"',
+    title: 'Approved Q4 Marketing Rollout',
     description: 'Sarah Jenkins approved Q4 marketing sprint deliverables.',
     time: '22 Nov · 09:42 AM',
     user: 'Sarah Jenkins',
@@ -92,24 +92,24 @@ export const RECENT_ACTIVITIES: ActivityItem[] = [
   },
   {
     id: 'act-2',
-    title: 'Everyone realizes why a new common language',
-    description: 'Marcus Vance deployed Skote Analytics API v2.4.',
+    title: 'Deployed Analytics API v2.4',
+    description: 'Marcus Vance pushed updated telemetry endpoints to production.',
     time: '17 Nov · 03:18 PM',
     user: 'Marcus Vance',
     avatar: ASSETS.marcusAvatar,
   },
   {
     id: 'act-3',
-    title: 'Joined the group "Boardsmanship Forum"',
-    description: 'Henry Wells onboarded 4 enterprise accounts from Berlin.',
+    title: 'Onboarded Enterprise Accounts',
+    description: 'Himanshu onboarded 4 enterprise clients for Rudra Innovative.',
     time: '15 Nov · 11:05 AM',
-    user: 'Henry Wells',
+    user: 'Himanshu',
     avatar: ASSETS.henryAvatar,
   },
   {
     id: 'act-4',
-    title: 'Responded to need "In-Kind Opportunity"',
-    description: 'Updated enterprise SLA documents and invoice templates.',
+    title: 'Finalized Client SLA Templates',
+    description: 'Updated enterprise SLA documents and billing invoice layouts.',
     time: '12 Nov · 05:30 PM',
     user: 'Elena Rostova',
   },
@@ -117,7 +117,7 @@ export const RECENT_ACTIVITIES: ActivityItem[] = [
 
 export const RECENT_ORDERS: OrderRecord[] = [
   {
-    id: '#SK2540',
+    id: '#VL2540',
     customer: 'Neal Matthews',
     avatar: ASSETS.marcusAvatar,
     product: 'Studio Wireless Headphones',
@@ -129,7 +129,7 @@ export const RECENT_ORDERS: OrderRecord[] = [
     shippingAddress: '412 Mercer St, Seattle, WA 98109',
   },
   {
-    id: '#SK2541',
+    id: '#VL2541',
     customer: 'Jamal Burnett',
     product: 'Minimalist Smart Watch Pro',
     date: '07 Oct, 2026',
@@ -140,7 +140,7 @@ export const RECENT_ORDERS: OrderRecord[] = [
     shippingAddress: '88 Pine Ave, Austin, TX 78701',
   },
   {
-    id: '#SK2542',
+    id: '#VL2542',
     customer: 'Juan Mitchell',
     avatar: ASSETS.henryAvatar,
     product: 'Ergonomic Studio Desk Lamp',
@@ -152,7 +152,7 @@ export const RECENT_ORDERS: OrderRecord[] = [
     shippingAddress: '215 Market St, San Francisco, CA 94105',
   },
   {
-    id: '#SK2543',
+    id: '#VL2543',
     customer: 'Barry Dick',
     product: 'Acoustic Foam Wall Panels',
     date: '05 Oct, 2026',
@@ -163,7 +163,7 @@ export const RECENT_ORDERS: OrderRecord[] = [
     shippingAddress: '941 Madison Ave, New York, NY 10021',
   },
   {
-    id: '#SK2544',
+    id: '#VL2544',
     customer: 'Ronald Taylor',
     avatar: ASSETS.sarahAvatar,
     product: 'Mechanical Keycap Set',
@@ -175,7 +175,7 @@ export const RECENT_ORDERS: OrderRecord[] = [
     shippingAddress: '1700 Lincoln St, Denver, CO 80203',
   },
   {
-    id: '#SK2545',
+    id: '#VL2545',
     customer: 'Jacob Hunter',
     product: 'USB-C Thunderbolt Dock',
     date: '04 Oct, 2026',
@@ -186,7 +186,7 @@ export const RECENT_ORDERS: OrderRecord[] = [
     shippingAddress: '510 Peachtree St, Atlanta, GA 30308',
   },
   {
-    id: '#SK2546',
+    id: '#VL2546',
     customer: 'Claire Beaumont',
     product: 'Studio Wireless Headphones',
     date: '03 Oct, 2026',
@@ -244,16 +244,16 @@ export const TOP_COUNTRIES: CountryStat[] = [
 ];
 
 export const TRANSACTIONS_DATA: TransactionRecord[] = [
-  { id: '#SK2540', billingName: 'Neal Matthews', date: '07 Oct, 2026', total: 400, status: 'Paid', method: 'Mastercard' },
-  { id: '#SK2541', billingName: 'Jamal Burnett', date: '07 Oct, 2026', total: 380, status: 'Chargeback', method: 'Visa' },
-  { id: '#SK2542', billingName: 'Juan Mitchell', date: '06 Oct, 2026', total: 384, status: 'Paid', method: 'PayPal' },
-  { id: '#SK2543', billingName: 'Barry Dick', date: '05 Oct, 2026', total: 412, status: 'Paid', method: 'Mastercard' },
-  { id: '#SK2544', billingName: 'Ronald Taylor', date: '04 Oct, 2026', total: 404, status: 'Refund', method: 'Visa' },
-  { id: '#SK2545', billingName: 'Jacob Hunter', date: '04 Oct, 2026', total: 392, status: 'Paid', method: 'PayPal' },
-  { id: '#SK2546', billingName: 'Claire Beaumont', date: '03 Oct, 2026', total: 515, status: 'Paid', method: 'Mastercard' },
-  { id: '#SK2547', billingName: 'Lucas Fernandez', date: '02 Oct, 2026', total: 275, status: 'Paid', method: 'Visa' },
-  { id: '#SK2548', billingName: 'Amina Patel', date: '01 Oct, 2026', total: 490, status: 'Refund', method: 'PayPal' },
-  { id: '#SK2549', billingName: 'David Kim', date: '30 Sep, 2026', total: 630, status: 'Paid', method: 'Mastercard' },
+  { id: '#VL2540', billingName: 'Neal Matthews', date: '07 Oct, 2026', total: 400, status: 'Paid', method: 'Mastercard' },
+  { id: '#VL2541', billingName: 'Jamal Burnett', date: '07 Oct, 2026', total: 380, status: 'Chargeback', method: 'Visa' },
+  { id: '#VL2542', billingName: 'Juan Mitchell', date: '06 Oct, 2026', total: 384, status: 'Paid', method: 'PayPal' },
+  { id: '#VL2543', billingName: 'Barry Dick', date: '05 Oct, 2026', total: 412, status: 'Paid', method: 'Mastercard' },
+  { id: '#VL2544', billingName: 'Ronald Taylor', date: '04 Oct, 2026', total: 404, status: 'Refund', method: 'Visa' },
+  { id: '#VL2545', billingName: 'Jacob Hunter', date: '04 Oct, 2026', total: 392, status: 'Paid', method: 'PayPal' },
+  { id: '#VL2546', billingName: 'Claire Beaumont', date: '03 Oct, 2026', total: 515, status: 'Paid', method: 'Mastercard' },
+  { id: '#VL2547', billingName: 'Lucas Fernandez', date: '02 Oct, 2026', total: 275, status: 'Paid', method: 'Visa' },
+  { id: '#VL2548', billingName: 'Amina Patel', date: '01 Oct, 2026', total: 490, status: 'Refund', method: 'PayPal' },
+  { id: '#VL2549', billingName: 'David Kim', date: '30 Sep, 2026', total: 630, status: 'Paid', method: 'Mastercard' },
 ];
 
 export const INITIAL_PRODUCTS: ProductItem[] = [
@@ -395,18 +395,18 @@ export const INITIAL_CUSTOMERS: CustomerItem[] = [
 
 export const INITIAL_KANBAN_TASKS: KanbanTask[] = [
   {
-    id: 'SK-101',
+    id: 'VL-101',
     title: 'Topnav layout design',
     description: 'Refine sticky header alignment and quick action dropdown spacing.',
     status: 'upcoming',
     priority: 'Low',
     dueDate: '14 Oct, 2026',
-    assignees: ['Henry Wells', 'Sarah Jenkins'],
+    assignees: ['Himanshu', 'Sarah Jenkins'],
     budget: 145,
     comments: 4,
   },
   {
-    id: 'SK-102',
+    id: 'VL-102',
     title: 'Create a New Landing UI',
     description: 'Build responsive promotional banners and pricing matrix.',
     status: 'upcoming',
@@ -417,7 +417,7 @@ export const INITIAL_KANBAN_TASKS: KanbanTask[] = [
     comments: 7,
   },
   {
-    id: 'SK-103',
+    id: 'VL-103',
     title: 'Brand logo design',
     description: 'Finalize SVG geometric mark and dark-mode contrast specs.',
     status: 'inprogress',
@@ -428,29 +428,29 @@ export const INITIAL_KANBAN_TASKS: KanbanTask[] = [
     comments: 5,
   },
   {
-    id: 'SK-104',
-    title: 'Skote Dashboard UI',
+    id: 'VL-104',
+    title: 'Velora Dashboard UI',
     description: 'Connect ApexCharts real-time filters and CSV export utilities.',
     status: 'inprogress',
     priority: 'High',
     dueDate: '20 Oct, 2026',
-    assignees: ['Henry Wells', 'Marcus Vance'],
+    assignees: ['Himanshu', 'Marcus Vance'],
     budget: 410,
     comments: 11,
   },
   {
-    id: 'SK-105',
+    id: 'VL-105',
     title: 'Redesign - Landing page',
     description: 'Completed typographic audit and accessibility contrast pass.',
     status: 'completed',
     priority: 'Low',
     dueDate: '09 Oct, 2026',
-    assignees: ['Henry Wells'],
+    assignees: ['Himanshu'],
     budget: 165,
     comments: 2,
   },
   {
-    id: 'SK-106',
+    id: 'VL-106',
     title: 'Multipurpose Landing',
     description: 'Delivered modular card library and responsive grid specs.',
     status: 'completed',
@@ -474,7 +474,7 @@ export const INITIAL_INVOICES: InvoiceRecord[] = [
     taxRate: 10,
     discount: 50,
     items: [
-      { id: 'li-1', description: 'Skote Admin UI Architecture', quantity: 1, unitPrice: 1200 },
+      { id: 'li-1', description: 'Velora Admin UI Architecture', quantity: 1, unitPrice: 1200 },
       { id: 'li-2', description: 'Custom ApexCharts Integration', quantity: 2, unitPrice: 350 },
     ],
   },
@@ -517,7 +517,7 @@ export const INITIAL_CHAT_THREADS: ChatThread[] = [
     unread: 2,
     lastSeen: 'Active now',
     messages: [
-      { id: 'm1', sender: 'them', text: 'Hey Henry! Did you review the updated Q4 revenue charts?', time: '10:02 AM' },
+      { id: 'm1', sender: 'them', text: 'Hey Himanshu! Did you review the updated Q4 revenue charts?', time: '10:02 AM' },
       { id: 'm2', sender: 'me', text: 'Yes, the Earning Overview curve looks super crisp. Exporting the CSV report now.', time: '10:04 AM' },
       { id: 'm3', sender: 'them', text: 'Awesome! Can we also confirm the dark mode contrast on the Kanban board?', time: '10:06 AM' },
     ],
@@ -552,10 +552,10 @@ export const INITIAL_EMAILS: EmailMessage[] = [
   {
     id: 'em-1',
     from: 'Sarah Jenkins',
-    email: 'sarah.j@skote-corp.io',
+    email: 'sarah.j@rudrainnovative.in',
     subject: 'Q4 Design System & Dashboard Release Notes',
     preview: 'Updated token specs for Light/Dark mode and responsive grids...',
-    body: 'Hi Henry,\n\nI have uploaded the finalized Q4 design system notes to the File Manager. All charts now automatically adapt to Light, Dark, and RTL modes.\n\nBest,\nSarah',
+    body: 'Hi Himanshu,\n\nI have uploaded the finalized Q4 design system notes to the File Manager. All charts now automatically adapt to Light, Dark, and RTL modes.\n\nBest,\nSarah',
     date: '10:24 AM',
     folder: 'inbox',
     read: false,
@@ -567,7 +567,7 @@ export const INITIAL_EMAILS: EmailMessage[] = [
     email: 'billing@northstar.io',
     subject: 'Payment Confirmation #INV-2026-041',
     preview: 'Wire transfer of $1,980.00 has been settled...',
-    body: 'Hello Team,\n\nThis is a confirmation that invoice #INV-2026-041 for $1,980.00 has been processed and settled.\n\nRegards,\nNorthstar Finance',
+    body: 'Hello Himanshu,\n\nThis is a confirmation that invoice #INV-2026-041 for $1,980.00 has been processed and settled.\n\nRegards,\nNorthstar Finance',
     date: 'Yesterday',
     folder: 'inbox',
     read: true,
@@ -576,10 +576,10 @@ export const INITIAL_EMAILS: EmailMessage[] = [
   {
     id: 'em-3',
     from: 'Marcus Vance',
-    email: 'marcus.v@skote-corp.io',
+    email: 'marcus.v@rudrainnovative.in',
     subject: 'API Performance Benchmarks - October',
     preview: 'Average p95 latency improved by 22% across regional nodes...',
-    body: 'Hi Henry,\n\nOur October benchmarks show p95 API latency down to 48ms after caching the analytics aggregations.\n\nCheers,\nMarcus',
+    body: 'Hi Himanshu,\n\nOur October benchmarks show p95 API latency down to 48ms after caching the analytics aggregations.\n\nCheers,\nMarcus',
     date: '12 Oct',
     folder: 'inbox',
     read: true,
@@ -634,23 +634,23 @@ export const CRM_CONTACTS: CrmContact[] = [
 ];
 
 export const INITIAL_CRM_DEALS: CrmDeal[] = [
-  { id: 'dl-1', title: 'Enterprise License Expansion', company: 'Mercer Architecture', owner: 'Henry Wells', stage: 'Proposal', amount: 48500, probability: 65, closeDate: '28 Oct, 2026' },
+  { id: 'dl-1', title: 'Enterprise License Expansion', company: 'Mercer Architecture', owner: 'Himanshu', stage: 'Proposal', amount: 48500, probability: 65, closeDate: '28 Oct, 2026' },
   { id: 'dl-2', title: 'Global Fleet Analytics Suite', company: 'Thorne Logistics', owner: 'Sarah Jenkins', stage: 'Negotiation', amount: 72000, probability: 80, closeDate: '04 Nov, 2026' },
   { id: 'dl-3', title: 'Cloud Telemetry Migration', company: 'Nordic Cloud AB', owner: 'Marcus Vance', stage: 'Discovery', amount: 95000, probability: 35, closeDate: '19 Nov, 2026' },
-  { id: 'dl-4', title: 'Robotics Operations Portal', company: 'Kuroda Robotics', owner: 'Henry Wells', stage: 'Closed Won', amount: 112000, probability: 100, closeDate: '10 Oct, 2026' },
+  { id: 'dl-4', title: 'Robotics Operations Portal', company: 'Kuroda Robotics', owner: 'Himanshu', stage: 'Closed Won', amount: 112000, probability: 100, closeDate: '10 Oct, 2026' },
 ];
 
 export const INITIAL_PROJECTS: ProjectItem[] = [
   {
     id: 'PRJ-01',
     name: 'New Admin Design System',
-    client: 'Skote Internal',
+    client: 'Rudra Innovative',
     description: 'Unified React + Tailwind component architecture with light/dark/RTL parity.',
     status: 'In Progress',
     progress: 78,
     dueDate: '24 Oct, 2026',
     budget: 24500,
-    team: ['Henry Wells', 'Sarah Jenkins', 'Marcus Vance'],
+    team: ['Himanshu', 'Sarah Jenkins', 'Marcus Vance'],
   },
   {
     id: 'PRJ-02',
@@ -672,7 +672,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     progress: 54,
     dueDate: '12 Nov, 2026',
     budget: 34000,
-    team: ['Marcus Vance', 'Henry Wells'],
+    team: ['Marcus Vance', 'Himanshu'],
   },
   {
     id: 'PRJ-04',

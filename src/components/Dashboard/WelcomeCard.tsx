@@ -13,8 +13,8 @@ export const WelcomeCard: React.FC = () => {
       <div className="relative bg-[#556ee6]/15 px-5 pb-8 pt-5 dark:bg-[#556ee6]/20">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <h2 className="text-[16px] font-semibold text-[#556ee6]">Welcome Back !</h2>
-            <p className="mt-1 text-[13px] text-[#556ee6]/85">Skote Admin Dashboard</p>
+            <h2 className="text-[16px] font-semibold text-[#556ee6]">Welcome Back, {userProfile.name}!</h2>
+            <p className="mt-1 text-[13px] text-[#556ee6]/85">Rudra Innovative · Velora Admin</p>
           </div>
 
           <svg viewBox="0 0 120 64" className="h-14 w-24 shrink-0 text-[#556ee6]/30" fill="none" aria-hidden="true">

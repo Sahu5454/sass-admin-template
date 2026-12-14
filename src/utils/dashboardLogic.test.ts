@@ -13,19 +13,19 @@ import type { KanbanTask } from '../types/skote';
 
 test('filterAndSortRecords filters case-insensitively and sorts numerically', () => {
   const rows = [
-    { id: 'SK2540', customer: 'Neal Matthews', amount: 400 },
-    { id: 'SK2541', customer: 'Jamal Burnett', amount: 380 },
-    { id: 'SK2542', customer: 'Juan Mitchell', amount: 640 },
+    { id: 'VL2540', customer: 'Neal Matthews', amount: 400 },
+    { id: 'VL2541', customer: 'Jamal Burnett', amount: 380 },
+    { id: 'VL2542', customer: 'Juan Mitchell', amount: 640 },
   ];
 
   const filtered = filterAndSortRecords(rows, 'mat', ['id', 'customer']);
   assert.equal(filtered.length, 1);
-  assert.equal(filtered[0].id, 'SK2540');
+  assert.equal(filtered[0].id, 'VL2540');
 
   const sortedDesc = filterAndSortRecords(rows, '', ['id'], { key: 'amount', direction: 'desc' });
   assert.deepEqual(
     sortedDesc.map((r) => r.id),
-    ['SK2542', 'SK2540', 'SK2541']
+    ['VL2542', 'VL2540', 'VL2541']
   );
 });
 
@@ -44,13 +44,13 @@ test('paginateItems clamps page boundaries and calculates indices cleanly', () =
 
 test('toCsvString escapes commas and quotes properly', () => {
   const csv = toCsvString(
-    [{ id: '1', note: 'Hello, "Skote"' }],
+    [{ id: '1', note: 'Hello, "Velora"' }],
     [
       { key: 'id', label: 'ID' },
       { key: 'note', label: 'Note' },
     ]
   );
-  assert.equal(csv, 'ID,Note\n1,"Hello, ""Skote"""');
+  assert.equal(csv, 'ID,Note\n1,"Hello, ""Velora"""');
 });
 
 test('calculateCartTotals computes discount, shipping threshold, tax, and total', () => {
@@ -92,7 +92,7 @@ test('moveKanbanTask moves target task immutably', () => {
       status: 'upcoming',
       priority: 'High',
       dueDate: '2026-12-20',
-      assignees: ['Henry'],
+      assignees: ['Himanshu'],
       budget: 1200,
       comments: 3,
     },
@@ -102,7 +102,7 @@ test('moveKanbanTask moves target task immutably', () => {
   assert.equal(tasks[0].status, 'upcoming');
 });
 
-test('getKpisByRange returns exact default Skote numbers for this_month', () => {
+test('getKpisByRange returns default KPI numbers for this_month', () => {
   const kpis = getKpisByRange('this_month');
   assert.equal(kpis.length, 4);
   assert.equal(kpis[0].value, '1,235');

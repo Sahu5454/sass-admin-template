@@ -18,7 +18,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
   {
     id: 'n1',
     title: 'Your order is placed',
-    message: 'New order #SK2546 from Claire Beaumont ($620.00)',
+    message: 'New order #VL2546 from Claire Beaumont ($620.00)',
     time: '3 min ago',
     read: false,
     type: 'order',
@@ -26,7 +26,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
   {
     id: 'n2',
     title: 'Sarah Jenkins',
-    message: 'It will seem like simplified English — Q4 charts ready.',
+    message: 'Hey Himanshu, Q4 revenue charts are ready for review.',
     time: '1 hour ago',
     read: false,
     type: 'chat',
@@ -35,7 +35,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
   {
     id: 'n3',
     title: 'Your item is shipped',
-    message: 'Order #SK2540 dispatched via Express Courier.',
+    message: 'Order #VL2540 dispatched via Express Courier.',
     time: '2 hours ago',
     read: false,
     type: 'shipped',
@@ -43,7 +43,7 @@ const INITIAL_NOTIFICATIONS: NotificationItem[] = [
   {
     id: 'n4',
     title: 'Marcus Vance',
-    message: 'As a skeptical Cambridge friend of mine occidental.',
+    message: 'Himanshu, staging deploy passed all checks with 0 errors.',
     time: '4 hours ago',
     read: true,
     type: 'chat',

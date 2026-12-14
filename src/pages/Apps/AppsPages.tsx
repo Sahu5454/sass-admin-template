@@ -323,7 +323,7 @@ export const ChatPage: React.FC = () => {
 
 /* 3. EMAIL INBOX */
 export const EmailInboxPage: React.FC = () => {
-  const { addToast } = useTheme();
+  const { addToast, userProfile } = useTheme();
   const [emails, setEmails] = useState<EmailMessage[]>(INITIAL_EMAILS);
   const [folder, setFolder] = useState<'inbox' | 'starred' | 'sent'>('inbox');
   const [selectedId, setSelectedId] = useState<string | null>(INITIAL_EMAILS[0].id);
@@ -342,7 +342,7 @@ export const EmailInboxPage: React.FC = () => {
     if (!toEmail.trim() || !subject.trim()) return;
     const sent: EmailMessage = {
       id: `em-${Date.now()}`,
-      from: 'Henry Wells',
+      from: userProfile.name,
       email: toEmail.trim(),
       subject: subject.trim(),
       preview: body.slice(0, 60),
@@ -507,7 +507,7 @@ export const EmailInboxPage: React.FC = () => {
 
 /* 4. KANBAN BOARD */
 export const KanbanPage: React.FC = () => {
-  const { addToast } = useTheme();
+  const { addToast, userProfile } = useTheme();
   const [tasks, setTasks] = useState<KanbanTask[]>(INITIAL_KANBAN_TASKS);
   const [modalOpen, setModalOpen] = useState(false);
   const [title, setTitle] = useState('');
@@ -529,13 +529,13 @@ export const KanbanPage: React.FC = () => {
     e.preventDefault();
     if (!title.trim()) return;
     const newTask: KanbanTask = {
-      id: `SK-${Math.floor(110 + Math.random() * 80)}`,
+      id: `VL-${Math.floor(110 + Math.random() * 80)}`,
       title: title.trim(),
       description: desc.trim() || 'Newly created sprint task.',
       status: 'upcoming',
       priority,
       dueDate: '25 Oct, 2026',
-      assignees: ['Henry Wells'],
+      assignees: [userProfile.name],
       budget: 220,
       comments: 0,
     };
@@ -673,7 +673,7 @@ export const FileManagerPage: React.FC = () => {
   const [files, setFiles] = useState([
     { id: 'f1', name: 'Design-System-Specs.fig', size: '24.5 MB', modified: '12 Oct, 2026', folder: 'Design' },
     { id: 'f2', name: 'Q4-Financial-Audit.xlsx', size: '4.2 MB', modified: '10 Oct, 2026', folder: 'Finance' },
-    { id: 'f3', name: 'Skote-API-Schema.json', size: '1.1 MB', modified: '08 Oct, 2026', folder: 'Engineering' },
+    { id: 'f3', name: 'Velora-API-Schema.json', size: '1.1 MB', modified: '08 Oct, 2026', folder: 'Engineering' },
     { id: 'f4', name: 'Brand-Assets-Pack.zip', size: '68.0 MB', modified: '04 Oct, 2026', folder: 'Marketing' },
   ]);
 

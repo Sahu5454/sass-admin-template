@@ -50,7 +50,7 @@ const ThemeContext = createContext<ThemeContextValue | null>(null);
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [settings, setSettings] = useState<LayoutSettings>(() => {
     try {
-      const saved = localStorage.getItem('skote_layout_settings');
+      const saved = localStorage.getItem('velora_layout_settings');
       return saved ? { ...DEFAULT_SETTINGS, ...JSON.parse(saved) } : DEFAULT_SETTINGS;
     } catch {
       return DEFAULT_SETTINGS;
@@ -82,11 +82,11 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   ]);
 
   const [userProfile, setUserProfile] = useState<UserProfile>({
-    name: 'Henry Wells',
-    role: 'UI/UX Designer',
-    email: 'henry.wells@skote.io',
-    phone: '+1 (415) 782-9041',
-    location: 'California, United States',
+    name: 'Himanshu',
+    role: 'Lead Developer',
+    email: 'himanshu@rudrainnovative.in',
+    phone: '+91 98765 43210',
+    location: 'Rudra Innovative · India',
     avatar: ASSETS.henryAvatar,
   });
 
@@ -95,7 +95,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     root.classList.toggle('dark', settings.theme === 'dark');
     root.setAttribute('dir', settings.rtl ? 'rtl' : 'ltr');
     try {
-      localStorage.setItem('skote_layout_settings', JSON.stringify(settings));
+      localStorage.setItem('velora_layout_settings', JSON.stringify(settings));
     } catch {
       // Ignore storage quota errors
     }

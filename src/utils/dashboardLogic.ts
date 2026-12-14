@@ -92,7 +92,7 @@ export function calculateCartTotals(
 } {
   const subtotal = items.reduce((sum, item) => sum + item.price * Math.max(0, item.quantity), 0);
   const normalizedCode = couponCode.trim().toUpperCase();
-  const discountRate = normalizedCode === 'SKOTE15' ? 0.15 : normalizedCode === 'SAVE10' ? 0.1 : 0;
+  const discountRate = normalizedCode === 'VELORA15' ? 0.15 : normalizedCode === 'SAVE10' ? 0.1 : 0;
   const discount = Number((subtotal * discountRate).toFixed(2));
   const taxable = Math.max(0, subtotal - discount);
   const shipping = subtotal === 0 ? 0 : taxable >= 500 ? 0 : 25;
