@@ -1,0 +1,8 @@
+{
+  "name": "Skote - Admin & Dashboard",
+  "description": "Skote-inspired React Admin Dashboard featuring comprehensive analytics, E-Commerce, CRM, Project Management, Apps, UI components, and full Light/Dark/RTL layout customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

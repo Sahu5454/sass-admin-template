@@ -1,0 +1,230 @@
+import type { NavSection } from '../types/skote';
+
+export const NAVIGATION_SECTIONS: NavSection[] = [
+  {
+    title: 'MENU',
+    items: [
+      {
+        id: 'dashboard',
+        label: 'Dashboards',
+        icon: 'Home',
+        badge: { text: '05', color: 'info' },
+        children: [
+          { id: 'dash-default', label: 'Default', path: '/' },
+          { id: 'dash-saas', label: 'SaaS', path: '/dashboard/saas' },
+          { id: 'dash-crypto', label: 'Crypto', path: '/dashboard/crypto' },
+          { id: 'dash-blog', label: 'Blog', path: '/dashboard/blog' },
+          { id: 'dash-jobs', label: 'Jobs', path: '/dashboard/jobs' },
+        ],
+      },
+    ],
+  },
+  {
+    title: 'APPS',
+    items: [
+      { id: 'calendar', label: 'Calendar', icon: 'Calendar', path: '/apps/calendar' },
+      { id: 'chat', label: 'Chat', icon: 'MessageSquare', path: '/apps/chat' },
+      { id: 'file-manager', label: 'File Manager', icon: 'FolderOpen', path: '/apps/file-manager' },
+      {
+        id: 'ecommerce',
+        label: 'Ecommerce',
+        icon: 'Store',
+        children: [
+          { id: 'ecom-products', label: 'Products', path: '/ecommerce/products' },
+          { id: 'ecom-product-detail', label: 'Product Details', path: '/ecommerce/product-details' },
+          { id: 'ecom-grid', label: 'Product Grid', path: '/ecommerce/product-grid' },
+          { id: 'ecom-orders', label: 'Orders', path: '/ecommerce/orders' },
+          { id: 'ecom-customers', label: 'Customers', path: '/ecommerce/customers' },
+          { id: 'ecom-cart', label: 'Cart', path: '/ecommerce/cart' },
+          { id: 'ecom-checkout', label: 'Checkout', path: '/ecommerce/checkout' },
+          { id: 'ecom-shops', label: 'Shops', path: '/ecommerce/shops' },
+        ],
+      },
+      {
+        id: 'crm',
+        label: 'CRM',
+        icon: 'Briefcase',
+        children: [
+          { id: 'crm-contacts', label: 'Contacts', path: '/crm/contacts' },
+          { id: 'crm-companies', label: 'Companies', path: '/crm/companies' },
+          { id: 'crm-deals', label: 'Deals', path: '/crm/deals' },
+          { id: 'crm-leads', label: 'Leads', path: '/crm/leads' },
+          { id: 'crm-activities', label: 'Activities', path: '/crm/activities' },
+        ],
+      },
+      {
+        id: 'email',
+        label: 'Email',
+        icon: 'Mail',
+        children: [{ id: 'email-inbox', label: 'Inbox', path: '/apps/email-inbox' }],
+      },
+      {
+        id: 'invoices',
+        label: 'Invoices',
+        icon: 'FileText',
+        children: [
+          { id: 'inv-list', label: 'Invoice List', path: '/invoices/list' },
+          { id: 'inv-detail', label: 'Invoice Details', path: '/invoices/details' },
+          { id: 'inv-create', label: 'Invoice Create', path: '/invoices/create' },
+        ],
+      },
+      {
+        id: 'projects',
+        label: 'Projects',
+        icon: 'Layers',
+        children: [
+          { id: 'proj-grid', label: 'Project Grid', path: '/projects/grid' },
+          { id: 'proj-list', label: 'Project List', path: '/projects/list' },
+          { id: 'proj-overview', label: 'Project Overview', path: '/projects/overview' },
+          { id: 'proj-tasks', label: 'Tasks', path: '/projects/tasks' },
+        ],
+      },
+      { id: 'kanban', label: 'Kanban Board', icon: 'Kanban', path: '/apps/kanban' },
+      {
+        id: 'contacts-profile',
+        label: 'Contacts & Profile',
+        icon: 'UserCheck',
+        children: [
+          { id: 'prof-user', label: 'User Profile', path: '/profile' },
+          { id: 'prof-settings', label: 'Account Settings', path: '/profile/settings' },
+          { id: 'prof-activity', label: 'User Activity', path: '/profile/activity' },
+          { id: 'extra-contacts', label: 'Contacts Grid', path: '/extra/contacts' },
+        ],
+      },
+    ],
+  },
+  {
+    title: 'PAGES',
+    items: [
+      {
+        id: 'auth',
+        label: 'Authentication',
+        icon: 'ShieldCheck',
+        children: [
+          { id: 'auth-login', label: 'Login', path: '/auth/login' },
+          { id: 'auth-register', label: 'Register', path: '/auth/register' },
+          { id: 'auth-recover', label: 'Recover Password', path: '/auth/recover-password' },
+          { id: 'auth-lock', label: 'Lock Screen', path: '/auth/lock-screen' },
+          { id: 'auth-confirm', label: 'Confirm Email', path: '/auth/confirm-email' },
+        ],
+      },
+      {
+        id: 'utility',
+        label: 'Utility Pages',
+        icon: 'FileCode',
+        children: [
+          { id: 'util-starter', label: 'Starter Page', path: '/utility/starter' },
+          { id: 'util-maintenance', label: 'Maintenance', path: '/utility/maintenance' },
+          { id: 'util-coming', label: 'Coming Soon', path: '/utility/coming-soon' },
+          { id: 'util-404', label: 'Error 404', path: '/utility/404' },
+          { id: 'util-500', label: 'Error 500', path: '/utility/500' },
+        ],
+      },
+      {
+        id: 'layouts',
+        label: 'Layouts',
+        icon: 'Layout',
+        children: [
+          { id: 'lay-vertical', label: 'Vertical', actionType: 'layoutType', actionValue: 'vertical' },
+          { id: 'lay-horizontal', label: 'Horizontal', actionType: 'layoutType', actionValue: 'horizontal' },
+          { id: 'lay-boxed', label: 'Boxed', actionType: 'layoutWidth', actionValue: 'boxed' },
+          { id: 'lay-fixed', label: 'Fixed', actionType: 'layoutPosition', actionValue: 'fixed' },
+          { id: 'lay-scrollable', label: 'Scrollable', actionType: 'layoutPosition', actionValue: 'scrollable' },
+        ],
+      },
+    ],
+  },
+  {
+    title: 'COMPONENTS',
+    items: [
+      {
+        id: 'ui',
+        label: 'UI Elements',
+        icon: 'Palette',
+        children: [
+          { id: 'ui-alerts', label: 'Alerts', path: '/ui/alerts' },
+          { id: 'ui-buttons', label: 'Buttons', path: '/ui/buttons' },
+          { id: 'ui-cards', label: 'Cards', path: '/ui/cards' },
+          { id: 'ui-carousel', label: 'Carousel', path: '/ui/carousel' },
+          { id: 'ui-dropdowns', label: 'Dropdowns', path: '/ui/dropdowns' },
+          { id: 'ui-grid', label: 'Grid', path: '/ui/grid' },
+          { id: 'ui-images', label: 'Images', path: '/ui/images' },
+          { id: 'ui-modals', label: 'Modals', path: '/ui/modals' },
+          { id: 'ui-progress', label: 'Progress Bars', path: '/ui/progress' },
+          { id: 'ui-notifications', label: 'Notifications', path: '/ui/notifications' },
+          { id: 'ui-tabs', label: 'Tabs & Accordions', path: '/ui/tabs' },
+          { id: 'ui-typography', label: 'Typography', path: '/ui/typography' },
+        ],
+      },
+      {
+        id: 'forms',
+        label: 'Forms',
+        icon: 'ClipboardList',
+        children: [
+          { id: 'form-basic', label: 'Basic Elements', path: '/forms/basic' },
+          { id: 'form-layouts', label: 'Form Layouts', path: '/forms/layouts' },
+          { id: 'form-validation', label: 'Form Validation', path: '/forms/validation' },
+          { id: 'form-advanced', label: 'Advanced Plugins', path: '/forms/advanced' },
+          { id: 'form-editors', label: 'Form Editors', path: '/forms/editors' },
+          { id: 'form-uploads', label: 'File Uploads', path: '/forms/uploads' },
+        ],
+      },
+      {
+        id: 'tables',
+        label: 'Tables',
+        icon: 'Table',
+        children: [
+          { id: 'tbl-basic', label: 'Basic Tables', path: '/tables/basic' },
+          { id: 'tbl-data', label: 'Data Tables', path: '/tables/data' },
+          { id: 'tbl-responsive', label: 'Responsive Tables', path: '/tables/responsive' },
+          { id: 'tbl-editable', label: 'Editable Tables', path: '/tables/editable' },
+        ],
+      },
+      {
+        id: 'charts',
+        label: 'Charts',
+        icon: 'BarChart3',
+        children: [
+          { id: 'chart-apex', label: 'ApexCharts', path: '/charts/apex' },
+          { id: 'chart-js', label: 'Chart.js', path: '/charts/chartjs' },
+          { id: 'chart-echarts', label: 'ECharts', path: '/charts/echarts' },
+          { id: 'chart-knob', label: 'Knob Charts', path: '/charts/knob' },
+        ],
+      },
+      {
+        id: 'icons',
+        label: 'Icons',
+        icon: 'Sparkles',
+        children: [
+          { id: 'icon-boxicons', label: 'Boxicons', path: '/icons/boxicons' },
+          { id: 'icon-mdi', label: 'Material Design Icons', path: '/icons/mdi' },
+          { id: 'icon-fa', label: 'Font Awesome', path: '/icons/fontawesome' },
+        ],
+      },
+      {
+        id: 'maps',
+        label: 'Maps',
+        icon: 'MapPin',
+        children: [
+          { id: 'map-google', label: 'Google Maps', path: '/maps/google' },
+          { id: 'map-vector', label: 'Vector Maps', path: '/maps/vector' },
+        ],
+      },
+      {
+        id: 'extra',
+        label: 'Extra Pages',
+        icon: 'Compass',
+        children: [
+          { id: 'ext-pricing', label: 'Pricing', path: '/extra/pricing' },
+          { id: 'ext-faqs', label: 'FAQs', path: '/extra/faqs' },
+          { id: 'ext-timeline', label: 'Timeline', path: '/extra/timeline' },
+          { id: 'ext-gallery', label: 'Gallery', path: '/extra/gallery' },
+          { id: 'ext-search', label: 'Search Results', path: '/extra/search' },
+          { id: 'ext-invoice', label: 'Invoice', path: '/invoices/details' },
+          { id: 'ext-profile', label: 'Profile', path: '/profile' },
+          { id: 'ext-contacts', label: 'Contacts', path: '/extra/contacts' },
+        ],
+      },
+    ],
+  },
+];

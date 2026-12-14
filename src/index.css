@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --skote-body-bg: #f8f8fb;
+    --skote-card-bg: #ffffff;
+    --skote-border: #eff2f7;
+    --skote-heading: #495057;
+    --skote-muted: #74788d;
+    --skote-primary: #556ee6;
+    --skote-primary-hover: #485ec4;
+    --skote-success: #34c38f;
+    --skote-info: #50a5f1;
+    --skote-warning: #f1b44c;
+    --skote-danger: #f46a6a;
+    --skote-sidebar-dark: #2a3042;
+    --skote-sidebar-dark-hover: #32394e;
+    --skote-sidebar-text: #a6b0cf;
+  }
+
+  .dark {
+    --skote-body-bg: #222736;
+    --skote-card-bg: #2a3042;
+    --skote-border: #32394e;
+    --skote-heading: #eff2f7;
+    --skote-muted: #a6b0cf;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+  }
+
+  body {
+    background-color: var(--skote-body-bg);
+    color: var(--skote-heading);
+    overflow-x: hidden;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.skote-card {
+  background-color: var(--skote-card-bg);
+  border-radius: 0.375rem;
+  box-shadow: 0 0.75rem 1.5rem rgba(18, 38, 63, 0.03);
+  border: 1px solid var(--skote-border);
+}
+
+.dark .skote-card {
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.16);
+}
+
+/* Custom subtle scrollbars for Skote sidebar and drawers */
+.skote-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.skote-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.skote-scroll::-webkit-scrollbar-thumb {
+  background: rgba(166, 176, 207, 0.25);
+  border-radius: 9999px;
+}
+
+.skote-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(166, 176, 207, 0.45);
+}
+
+/* ApexCharts tooltip compatibility in light & dark mode */
+.apexcharts-tooltip {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  box-shadow: 0 4px 16px rgba(18, 38, 63, 0.12) !important;
+}
+
+.dark .apexcharts-tooltip {
+  background: #222736 !important;
+  border-color: #32394e !important;
+  color: #eff2f7 !important;
+}
+
+.dark .apexcharts-tooltip-title {
+  background: #2a3042 !important;
+  border-bottom-color: #32394e !important;
+  color: #eff2f7 !important;
+}
+
+.dark .apexcharts-legend-text {
+  color: #a6b0cf !important;
+}
+
+.dark .apexcharts-text,
+.dark .apexcharts-datalabel-label,
+.dark .apexcharts-datalabel-value {
+  fill: #a6b0cf !important;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
